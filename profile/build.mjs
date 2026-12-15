@@ -75,7 +75,7 @@ for(const theme of ['dark','light']){
  const log=[
  ['HEAD','Open to internships and research collaborations.'],
  ['club','I lead the Advisory Office Unit at DSIA Club.'],
- ['ml','I built AquaPilot AI to flag unusual water use in simulated data.'],
+ ['ml','AquaPilot AI flags unusual water use in simulated meter data.'],
  ['data','I explored how employment varies across Moroccan provinces.'],
  ['study','I study machine learning and statistical modeling at ENSA Marrakech.']]
  let about=title('about','git log --graph')
@@ -100,10 +100,10 @@ for(const theme of ['dark','light']){
   const x=120+180*i
   const rows=Math.round(7*n/Math.max(1,...stats))
   for(const j of seq(7))for(const k of seq(6)){
-   const square=block(x-41+k*14,181-14*j,12,j<rows?red:tile)
+   const square=block(x-41+k*14,184-14*j,12,j<rows?red:tile)
    towers+=j<rows?motion(square,j*10+k*4+i*8,'drop'):square
   }
-  towers+=text(x,98,n,30,ink,700,'middle')+text(x,224,labels[i],17,muted,500,'middle')
+  towers+=text(x,82,n,28,ink,700,'middle')+text(x,224,labels[i],17,muted,500,'middle')
  })
  card('stats',254,towers,stats.map((n,i)=>n+' '+labels[i]).join(', ')+' — public GitHub activity')
  const shades=[red,palette[6],dark?'#dd95c7':'#91376c',muted]
