@@ -1,58 +1,12 @@
-![Mohannad Elhachimi — Data Science & AI Engineering Student](assets/header.svg)
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Turning+data+into+intelligence.;Learning.+Experimenting.+Engineering.;Building+for+real-world+impact." alt="Turning data into intelligence" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/header-dark.svg"><img width="100%" src="assets/grid/header-light.svg" alt="Mohannad Elhachimi — Data Science &amp; AI Engineering Student at ENSA Marrakech, Morocco"></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/about-dark.svg"><img width="100%" src="assets/grid/about-light.svg" alt="Open to internships and research collaborations. I lead the Advisory Office Unit at DSIA Club. I built AquaPilot AI to flag unusual water use in simulated data. I explored how employment varies across Moroccan provinces. I study machine learning and statistical modeling at ENSA Marrakech."></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/stack-dark.svg"><img width="100%" src="assets/grid/stack-light.svg" alt="Python, C++, MySQL, NumPy, pandas, scikit-learn, Jupyter, Streamlit, Git, GitHub, React, Vite"></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/stats-dark.svg"><img width="100%" src="assets/grid/stats-light.svg" alt="8 Commits, 0 PRs, 0 Issues, 0 Stars, 3 Repos — public GitHub activity"></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/languages-dark.svg"><img width="100%" src="assets/grid/languages-light.svg" alt="Python 100% of code by bytes"></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/streak-dark.svg"><img width="100%" src="assets/grid/streak-light.svg" alt="Past 365 days · longest streak of 1 day"></picture><br>
+  <a href="https://github.com/mohannadelhachimi/aquapilot-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/project0-dark.svg"><img width="49%" src="assets/grid/project0-light.svg" alt="AquaPilot AI — Flagging unusual water use in simulated meter readings."></picture></a> <a href="https://github.com/mohannadelhachimi/disparites-emploi-maroc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/project1-dark.svg"><img width="49%" src="assets/grid/project1-light.svg" alt="Morocco Data Explorer — Comparing provincial employment rates using HCP data."></picture></a><br>
+  <a href="https://mohannad-elhachimi.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/project2-dark.svg"><img width="49%" src="assets/grid/project2-light.svg" alt="Portfolio — My engineering projects in two languages."></picture></a> <a href="https://github.com/mohannadelhachimi/mohannadelhachimi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/project3-dark.svg"><img width="49%" src="assets/grid/project3-light.svg" alt="Profile generator — Turning public GitHub activity into animated SVG cards."></picture></a><br>
+  <a href="https://mohannad-elhachimi.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/link0-dark.svg"><img width="32%" src="assets/grid/link0-light.svg" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/mohannad-elhachimi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/link1-dark.svg"><img width="32%" src="assets/grid/link1-light.svg" alt="LinkedIn"></picture></a> <a href="https://github.com/mohannadelhachimi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/link2-dark.svg"><img width="32%" src="assets/grid/link2-light.svg" alt="GitHub"></picture></a><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grid/footer-dark.svg"><img width="100%" src="assets/grid/footer-light.svg" alt="git push origin main — Everything up-to-date"></picture>
 </p>
-
-<p align="center">
-  <a href="https://mohannad-elhachimi.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mohannad-elhachimi/">LinkedIn</a>
-</p>
-
-## 01 / About me
-
-<p align="center">
-  <img src="assets/portrait.gif" width="220" alt="Animated portrait of Mohannad Elhachimi with a digital scan effect" />
-</p>
-
-I am a Data Science & Artificial Intelligence engineering student at **ENSA Marrakech, Morocco**. My interests include applied machine learning, statistical modeling and building data-driven solutions to real-world problems.
-
-- **Currently:** strengthening my engineering foundations through hands-on projects and experimentation.
-- **Leadership:** Head of the Advisory Office Unit — DSIA Club.
-- **Open to:** internships, research collaborations and technical projects.
-
-## 02 / Technical toolkit
-
-**Programming & databases**
-
-![Python, C++, SQL and MySQL](assets/skills-core.svg)
-
-**Data science & machine learning**
-
-![NumPy, Pandas, scikit-learn, Matplotlib and Jupyter](assets/skills-data.svg)
-
-**Development & tools**
-
-![Git, GitHub, Streamlit, React and Vite](assets/skills-tools.svg)
-
-## 03 / Selected work
-
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [AquaPilot AI](https://github.com/mohannadelhachimi/aquapilot-ai) | Water intelligence and anomaly detection prototype | Python, scikit-learn, Streamlit |
-| [Morocco Data Explorer](https://github.com/mohannadelhachimi/disparites-emploi-maroc) | Regional labor-market analysis using official Moroccan statistics | Pandas, NumPy, Matplotlib |
-| [Personal Portfolio](https://mohannad-elhachimi.vercel.app/) | Bilingual engineering portfolio | React, Vite |
-
-## 04 / GitHub activity
-
-![Live GitHub statistics](https://www.gitskins.com/api/section/stats?username=mohannadelhachimi&theme=github-dark)
-
-![Repository language distribution](https://www.gitskins.com/api/section/stack?username=mohannadelhachimi&theme=github-dark)
-
-### Contribution snake
-
-![Animated contribution snake](assets/snake.svg)
-
----
-
-<p align="center"><sub>BUILD WITH PURPOSE · LEARN WITH CURIOSITY · ENGINEER FOR IMPACT</sub></p>

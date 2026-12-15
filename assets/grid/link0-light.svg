@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="70" viewBox="0 0 308 70" role="img"><title>Portfolio</title><style>text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+@keyframes build{0%,100%{opacity:0;transform:translateY(6px)}7%,89%{opacity:1;transform:none}}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-18px)}6%,89%{opacity:1;transform:none}}
+@keyframes flip{0%,100%{opacity:0;transform:scaleX(.01)}6%,89%{opacity:1;transform:none}}
+@keyframes noise{0%,100%{opacity:1}12%,89%{opacity:0}}
+@media(prefers-reduced-motion:reduce){g{animation:none!important}.noise{display:none}}</style><rect x=".5" y=".5" width="307" height="69" rx="18" fill="#fff6ef" stroke="#e7cfc5"/><g style="animation:build 12s 0.00s infinite both"><rect x="31" y="29" width="12" height="12" rx="1.6800000000000002" fill="#cf142e"/></g><text x="60" y="43" fill="#28191a" font-size="22" font-weight="700" text-anchor="start">Portfolio</text><text x="265" y="43" fill="#78534e" font-size="22" font-weight="400" text-anchor="start">↗</text></svg>
